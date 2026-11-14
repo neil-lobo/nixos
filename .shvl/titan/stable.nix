@@ -8,7 +8,6 @@ pkgs:
 		lact
 		neo4j
 		ryubing
-		stremio
 		waywall
 	]
 )
