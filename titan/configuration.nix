@@ -1,5 +1,6 @@
 {
   system,
+  lib,
   pkgs,
   pkgsUnstable,
   config,
@@ -26,6 +27,7 @@ in
   networking = {
     hostName = "titan";
     firewall.allowedTCPPorts = [ 8080 ];
+    nameservers = lib.mkBefore [ "10.0.0.144" ];
   };
 
   services = {
