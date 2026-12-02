@@ -95,6 +95,13 @@ in
     nix-ld = {
       enable = true;
     };
+    obs-studio = {
+      enable = true;
+      enableVirtualCamera = true; # Automatically configures v4l2loopback
+      plugins = with pkgs.obs-studio-plugins; [
+        droidcam-obs
+      ];
+    };
   };
 
   security.polkit.extraConfig = ''
@@ -107,13 +114,16 @@ in
     });
   '';
 
-  users.users.neil.packages =
-    (import ../.shvl/titan/stable.nix pkgs)
-    ++ (import ../.shvl/titan/unstable.nix pkgsUnstable)
-    ++ [
-      (import ./pkgs/chrome.nix { pkgs = pkgsUnstable; })
-      ninjabrainbot-derivation
-    ];
+  users.users.neil = {
+    packages =
+      (import ../.shvl/titan/stable.nix pkgs)
+      ++ (import ../.shvl/titan/unstable.nix pkgsUnstable)
+      ++ [
+        (import ./pkgs/chrome.nix { pkgs = pkgsUnstable; })
+        ninjabrainbot-derivation
+      ];
+    extraGroups = [ "video" ];
+  };
 
   system.stateVersion = "25.05"; # Did you read the comment?
 }

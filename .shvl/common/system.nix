@@ -8,6 +8,7 @@ pkgs:
 		coreboot-toolchain.x64
 		dig
 		docker
+		droidcam
 		git
 		go
 		gparted
@@ -31,6 +32,7 @@ pkgs:
 		toybox
 		unzip
 		update-systemd-resolved
+		v4l-utils
 		vim
 		wget
 		wine
