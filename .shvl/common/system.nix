@@ -34,6 +34,7 @@ pkgs:
 		update-systemd-resolved
 		v4l-utils
 		vim
+		watchexec
 		wget
 		wine
 		xorg.xeyes
