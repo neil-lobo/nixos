@@ -183,16 +183,16 @@
     },
     "nixpkgs_6": {
       "locked": {
-        "lastModified": 1777077449,
-        "narHash": "sha256-AIiMJiqvGrN4HyLEbKAoCSRRYn0rnlW5VbKNIMIYqm4=",
+        "lastModified": 1796288735,
+        "narHash": "sha256-T8KUB70oTLD9fjeCP0yS2gNVD4FiVTParnFUtZy42oI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "a4bf06618f0b5ee50f14ed8f0da77d34ecc19160",
+        "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "nixos-25.11",
+        "ref": "nixos-26.11",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -251,11 +251,11 @@
         "nixpkgs": "nixpkgs_6"
       },
       "locked": {
-        "lastModified": 1796181923,
-        "narHash": "sha256-ay2DgRMrq8T/vXRqkQz0drhpbZbnuqv07A4gpwehTCc=",
+        "lastModified": 1796583405,
+        "narHash": "sha256-2zfF7lsz4/DQ0HO0xXQx+7XBn5PqdjkNrEnVzWxY1Nc=",
         "ref": "refs/heads/technorino",
-        "rev": "cadcd585b99ce3960ca33f8c5ec8d091a7b2c367",
-        "revCount": 6774,
+        "rev": "fa87a228f33c6640d76dd9e13cc94eea6d0c8180",
+        "revCount": 6791,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/2547techno/technorino"
