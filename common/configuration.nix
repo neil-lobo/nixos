@@ -144,10 +144,12 @@ in
     substituters = [
       "https://technorino.cachix.org"
       "https://shvl.cachix.org"
+      "https://cache.tupids.dev"
     ];
     trusted-public-keys = [
       "technorino.cachix.org-1:u2mWFvgBuof1W3wr8VT5UQ10m4T1yoJb6fVnmhXf04o="
       "shvl.cachix.org-1:wli03XQetW1I6IRGGyrNoMqBocdaU+GNsbEStfVAZEw="
+      "tupids-cache:ictvPKcj2la3pJWzVugj2CgSArJN3bjyw083rKbA/L4="
     ];
   };
 
