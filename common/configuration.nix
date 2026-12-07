@@ -7,6 +7,7 @@
   technorino,
   shvl,
   nsearch,
+  git-ws,
   ...
 }:
 
@@ -14,6 +15,7 @@ let
   technorino-derivation = technorino.packages.${system}.default;
   shvl-derivation = shvl.packages.${system}.default;
   nsearch-derivation = nsearch.packages.${system}.default;
+  git-ws-derivation = git-ws.packages.${system}.git-ws;
 in
 {
   boot = {
@@ -171,6 +173,7 @@ in
             technorino-derivation
             shvl-derivation
             nsearch-derivation
+            git-ws-derivation
             (import ./pkgs/discord.nix { pkgs = pkgsUnstable; })
           ];
       };

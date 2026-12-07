@@ -10,6 +10,7 @@
     home-manager.url = "github:nix-community/home-manager/release-25.05";
     nix-flatpak.url = "github:gmodena/nix-flatpak";
     nsearch.url = "github:niksingh710/nsearch";
+    git-ws.url = "github:tupids/depot";
   };
 
   outputs =
@@ -23,6 +24,7 @@
       home-manager,
       nix-flatpak,
       nsearch,
+      git-ws,
     }:
     let
       system = "x86_64-linux";
@@ -36,6 +38,7 @@
               technorino
               shvl
               nsearch
+              git-ws
               ;
             pkgsUnstable = import nixpkgs-unstable {
               inherit system;
@@ -63,6 +66,7 @@
               ninjabrainbot
               nix-flatpak
               nsearch
+              git-ws
               ;
             pkgsUnstable = import nixpkgs-unstable {
               inherit system;
